@@ -143,11 +143,13 @@ source <(npx --yes nnw-theme@2 completion bash)
 
 ## What `check` tests
 
-`check` validates and packages the theme, then renders 16 cases in WebKit: two
-articles on macOS, iPhone, and iPad in light and dark, plus large text and Article
-JavaScript turned off. Each fixture you add also gets checked on macOS and iPhone in
-both appearances. Every footnote marker has to open NetNewsWire's popover with its
-note, stay legible, and look like the others. External requests are blocked.
+`check` validates and packages the theme, then renders 18 cases in WebKit: two
+articles on macOS, iPhone, and iPad in light and dark, plus large text, Article
+JavaScript turned off, and how older NetNewsWire releases show the theme. That last
+pair is skipped if you delete `template7.3.html`. Each fixture you add also gets
+checked on macOS and iPhone in both appearances. Every footnote marker has to open
+NetNewsWire's popover with its note, stay legible, and look like the others. External
+requests are blocked.
 
 Results go to `build/preview/`, a gallery grouped by scenario with failures listed
 first. The release ZIP goes to `build/release/`.
